@@ -1,6 +1,6 @@
 {
  "v": 1,
- "publishedAt": "2026-11-11T19:06:10Z",
+ "publishedAt": "2026-11-19T12:38:36Z",
  "lessons": [
   {
    "blocks": [
@@ -1350,6 +1350,339 @@
    "end": "20:15",
    "id": "vhs4",
    "name": "VHS Stunde 4",
+   "start": "18:45"
+  },
+  {
+   "blocks": [
+    {
+     "id": "v5b1",
+     "steps": [
+      {
+       "id": "v5s01",
+       "img": "69cae2c803619632c3e5475c09fe554b",
+       "min": 2,
+       "name": "Ankommen",
+       "note": "gemeinsamer Atemzug",
+       "text": ""
+      },
+      {
+       "id": "v5s02",
+       "img": "62ceb0fb20244d2c3e6e9099b887b80b",
+       "min": 2,
+       "name": "Pinguingang",
+       "note": "",
+       "text": ""
+      },
+      {
+       "id": "v5s03",
+       "img": "6a90edb1a7fa275380f1ce7a9397547e",
+       "min": 2,
+       "name": "Beine und Arme heben",
+       "note": "abwechselnd",
+       "text": ""
+      },
+      {
+       "id": "v5s04",
+       "img": "adf9a209057a8ee1f844853abdc5ea2a",
+       "min": 5,
+       "name": "Krieger I",
+       "note": "beide Seiten · dynamische Aufwärmsequenz",
+       "text": ""
+      },
+      {
+       "id": "v5s05",
+       "img": "346416a1b76d107ae845a6e6972445cd",
+       "min": 2,
+       "name": "Hände Kopf ↔ Nieren",
+       "note": "Handrücken, Guy",
+       "text": ""
+      },
+      {
+       "id": "v5s06",
+       "img": "2a56ec1dcf13cc1b0b37e9996a113b5c",
+       "min": 4,
+       "name": "Wirbelsäule bewegen",
+       "note": "in vier Richtungen",
+       "text": ""
+      },
+      {
+       "id": "v5s07",
+       "img": "f18411c82842bcbdfb8de8084adc7cb4",
+       "min": 1,
+       "name": "Berghaltung",
+       "note": "Tadasana · nachspüren",
+       "text": ""
+      }
+     ],
+     "title": "Aufwärmen im Stehen"
+    },
+    {
+     "id": "v5b2",
+     "steps": [
+      {
+       "id": "v5s09",
+       "img": "a75d15dffef77cb6e76378dc81e050d8",
+       "min": 3,
+       "name": "Baum",
+       "note": "beide Seiten",
+       "text": ""
+      }
+     ],
+     "title": "Standpositionen"
+    },
+    {
+     "id": "v5b7",
+     "steps": [
+      {
+       "id": "v5s28",
+       "img": "cf8128270d7a628b6e353dd4bc40783b",
+       "min": 3,
+       "name": "Becken kippen",
+       "note": "Rückenlage · klein und atemgeführt",
+       "text": ""
+      },
+      {
+       "id": "v5s29",
+       "img": "eedf88e5960324c7bac039bb28ebcd8f",
+       "min": 3,
+       "name": "Knie kreisen",
+       "note": "",
+       "text": ""
+      },
+      {
+       "id": "v5s30",
+       "img": "22ebb354efba2bce6ca6bbfb5af3a7f4",
+       "min": 3,
+       "name": "Ferse wegschieben",
+       "note": "abwechselnd l/r",
+       "text": ""
+      },
+      {
+       "id": "v5s31",
+       "img": "eedf88e5960324c7bac039bb28ebcd8f",
+       "min": 2,
+       "name": "Pinguin",
+       "note": "Oberk. leicht gehoben",
+       "text": ""
+      },
+      {
+       "id": "v5s32",
+       "img": "d0c4e0d896ff91d5ad2682db65bbc6ad",
+       "min": 3,
+       "name": "Schulterbrücke",
+       "note": "dynamisch · ruhige Atmung",
+       "text": ""
+      }
+     ],
+     "title": "Bauchmuskeln"
+    },
+    {
+     "id": "v5b3",
+     "steps": [
+      {
+       "id": "v5s11",
+       "img": "1413396da01ea0638886b1197ff40091",
+       "min": 1,
+       "name": "Gräser im Wind",
+       "note": "Sitz, Beine angewinkelt, auf Arme gestützt",
+       "text": ""
+      },
+      {
+       "id": "v5s12",
+       "img": "5044a950adae69e06d6b9679d813d0de",
+       "min": 1,
+       "name": "Einbeinige Vorbeuge",
+       "note": "rechts",
+       "text": ""
+      },
+      {
+       "flip": true,
+       "id": "v5s13",
+       "img": "5044a950adae69e06d6b9679d813d0de",
+       "min": 1,
+       "name": "Einbeinige Vorbeuge",
+       "note": "links",
+       "text": ""
+      },
+      {
+       "id": "v5s14",
+       "img": "f2a998ed147be3eeaf38fda994ff1ff1",
+       "min": 1,
+       "name": "Schmetterling",
+       "note": "",
+       "text": ""
+      }
+     ],
+     "title": "Sitz"
+    },
+    {
+     "id": "v5b4",
+     "steps": [
+      {
+       "id": "v5s15",
+       "img": "2e0e57e8268e390f1503c07594abf80c",
+       "min": 1,
+       "name": "Rückenlage",
+       "note": "ankommen",
+       "text": ""
+      },
+      {
+       "id": "v5s16",
+       "img": "598d71fa681cda1dc2565e63c201f2e7",
+       "min": 1,
+       "name": "Apanasana",
+       "note": "rechts · linkes Bein lang ausgestreckt",
+       "text": ""
+      },
+      {
+       "id": "v5s17",
+       "img": "0b21def9acbf731e878b0c2f4aded162",
+       "min": 1,
+       "name": "Hüftadduktoren",
+       "note": "Bein nach rechts sinken lassen · linken Arm ausstrecken",
+       "text": ""
+      },
+      {
+       "id": "v5s18",
+       "img": "0899b6ab5cf9c6485de26cce22d8c4b0",
+       "min": 1,
+       "name": "Liegende Drehung",
+       "note": "Bein auf die linke Seite · linken Arm ausstrecken · Hüfte \"gestapelt\"",
+       "text": ""
+      },
+      {
+       "id": "v5s19",
+       "img": "bc883d1c69d67a260dc9b15092b6fcb9",
+       "min": 1,
+       "name": "Halbes Happy Baby",
+       "note": "rechts · linkes Bein aufgestellt",
+       "text": ""
+      },
+      {
+       "id": "v5s20",
+       "img": "b0f01e90fc763c6dafed386b43a72b01",
+       "min": 1,
+       "name": "Beinrückseite dehnen",
+       "note": "rechts · Bein senkrecht nach oben",
+       "text": ""
+      }
+     ],
+     "title": "Rückenlage – rechte Seite"
+    },
+    {
+     "id": "v5b5",
+     "steps": [
+      {
+       "flip": true,
+       "id": "v5s21",
+       "img": "598d71fa681cda1dc2565e63c201f2e7",
+       "min": 1,
+       "name": "Apanasana",
+       "note": "links · rechtes Bein lang ausgestreckt",
+       "text": ""
+      },
+      {
+       "flip": true,
+       "id": "v5s22",
+       "img": "0b21def9acbf731e878b0c2f4aded162",
+       "min": 1,
+       "name": "Hüftadduktoren",
+       "note": "Bein nach links sinken lassen · rechten Arm ausstrecken",
+       "text": ""
+      },
+      {
+       "flip": true,
+       "id": "v5s23",
+       "img": "0899b6ab5cf9c6485de26cce22d8c4b0",
+       "min": 1,
+       "name": "Liegende Drehung",
+       "note": "Bein auf die rechte Seite · rechten Arm ausstrecken· Hüfte \"gestapelt\"",
+       "text": ""
+      },
+      {
+       "flip": true,
+       "id": "v5s24",
+       "img": "bc883d1c69d67a260dc9b15092b6fcb9",
+       "min": 1,
+       "name": "Halbes Happy Baby",
+       "note": "links · rechtes Bein aufgestellt",
+       "text": ""
+      },
+      {
+       "id": "v5s25",
+       "img": "b85bbaff47aed113fc46fdbd5e84211c",
+       "min": 1,
+       "name": "Beinrückseite dehnen",
+       "note": "links · Bein senkrecht nach oben",
+       "text": ""
+      }
+     ],
+     "title": "Rückenlage – linke Seite"
+    },
+    {
+     "id": "v5b6",
+     "steps": [
+      {
+       "id": "v5s26",
+       "img": "ee2769e56cd3c8c5717b821065311021",
+       "min": 1,
+       "name": "Yoga-Paket",
+       "note": "beide Knie zur Brust",
+       "text": ""
+      },
+      {
+       "id": "v5s27",
+       "img": "090c6b754c87632ef9b717c596d188d5",
+       "min": 1,
+       "name": "Beine kreisen",
+       "note": "Rückenmassage",
+       "text": ""
+      }
+     ],
+     "title": "Abschluss"
+    },
+    {
+     "id": "v5b8",
+     "steps": [
+      {
+       "id": "v5s33",
+       "img": "223647ff325049532c2e466e79a74b67",
+       "min": 3,
+       "name": "Bauchatmung",
+       "note": "",
+       "text": ""
+      },
+      {
+       "id": "v5s34",
+       "img": "223647ff325049532c2e466e79a74b67",
+       "min": 3,
+       "name": "Kapalabati",
+       "note": "",
+       "text": ""
+      },
+      {
+       "id": "v5s35",
+       "img": "223647ff325049532c2e466e79a74b67",
+       "min": 3,
+       "name": "2-stufige Einatmung",
+       "note": "durch Mund aus",
+       "text": ""
+      },
+      {
+       "id": "v5s36",
+       "img": "8251143a188ffb73c1a4f0768888f35b",
+       "min": 10,
+       "name": "Savasana",
+       "note": "ruhige Atemwahrnehmung",
+       "text": ""
+      }
+     ],
+     "title": "Savasana"
+    }
+   ],
+   "end": "20:15",
+   "id": "vhs5",
+   "name": "VHS Stunde 5",
    "start": "18:45"
   }
  ],
