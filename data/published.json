@@ -1,6 +1,6 @@
 {
  "v": 1,
- "publishedAt": "2026-11-19T12:38:36Z",
+ "publishedAt": "2026-11-26T15:42:08Z",
  "lessons": [
   {
    "blocks": [
@@ -1683,6 +1683,234 @@
    "end": "20:15",
    "id": "vhs5",
    "name": "VHS Stunde 5",
+   "start": "18:45"
+  },
+  {
+   "blocks": [
+    {
+     "id": "0yan4nlmf2",
+     "steps": [
+      {
+       "id": "4tjhcwlmf3",
+       "img": "223647ff325049532c2e466e79a74b67",
+       "min": 2,
+       "name": "Ankommen",
+       "note": "",
+       "text": ""
+      },
+      {
+       "id": "3j1b2ik0v4",
+       "img": "d9fbc856322747380ff6b90e7119d36e",
+       "min": 2,
+       "name": "Beine Arme Gegenläufig Heben",
+       "note": "",
+       "text": ""
+      },
+      {
+       "id": "sm4u2oaol12",
+       "img": "9a44993691ce0e848cc8a1ac14515a7d",
+       "min": 2,
+       "name": "Hände + Arme",
+       "note": "",
+       "text": "TYI Übungen"
+      }
+     ],
+     "title": "Aufwärmen"
+    },
+    {
+     "id": "ilevag2e95",
+     "steps": [
+      {
+       "id": "i1jgok2e96",
+       "img": "346416a1b76d107ae845a6e6972445cd",
+       "min": 2,
+       "name": "abw. hinter Kopf - Nieren",
+       "note": "",
+       "text": ""
+      },
+      {
+       "id": "16cm6x1wy7",
+       "img": "",
+       "min": 2,
+       "name": "Ellbogen kreisen",
+       "note": "",
+       "text": ""
+      },
+      {
+       "id": "6w7b8nzmz8",
+       "img": "",
+       "min": 2,
+       "name": "Schultern kreisen",
+       "note": "",
+       "text": ""
+      },
+      {
+       "id": "lg6lve6pl9",
+       "img": "adf9a209057a8ee1f844853abdc5ea2a",
+       "min": 4,
+       "name": "Krieger I",
+       "note": "",
+       "text": "U-Haltung (dynamisch), Seitneigung, Drehung"
+      },
+      {
+       "id": "qfqbmcpav11",
+       "img": "e401462db829434b3afbdd30a377584c",
+       "min": 2,
+       "name": "Gomuk Asana",
+       "note": "Vorübung (Ellbogen halten)",
+       "text": ""
+      },
+      {
+       "id": "kxjogifho10",
+       "img": "",
+       "min": 3,
+       "name": "Adler",
+       "note": "",
+       "text": ""
+      }
+     ],
+     "title": "Schultern"
+    },
+    {
+     "id": "0kghe6pau14",
+     "steps": [
+      {
+       "id": "4a82ntpau15",
+       "img": "cdb9e8d1108f5f309cc30c27b37a3df3",
+       "min": 2,
+       "name": "Katze-Kuh",
+       "note": "",
+       "text": ""
+      },
+      {
+       "id": "nw4zcn4mp16",
+       "img": "",
+       "min": 2,
+       "name": "Panther",
+       "note": "",
+       "text": ""
+      },
+      {
+       "id": "o6ci3b9rv17",
+       "img": "f4d81a7406427f9fea551f5ad4d42733",
+       "min": 3,
+       "name": "Thread the Needle",
+       "note": "Mit ausgestelltem Bein",
+       "text": ""
+      },
+      {
+       "id": "bi3uhm5nk18",
+       "img": "fd912fdda6cbe77ddd5f9693c78917ae",
+       "min": 2,
+       "name": "Herabschauender Hund",
+       "note": "",
+       "text": ""
+      }
+     ],
+     "title": "4-Füßler"
+    },
+    {
+     "id": "v5rzileqv19",
+     "steps": [
+      {
+       "id": "ghyht3r7s31",
+       "img": "aba4c8b1a67a39b654eb611b3d63af58",
+       "min": 1,
+       "name": "Bauchentspannungslage",
+       "note": "",
+       "text": ""
+      },
+      {
+       "id": "6mvm22eqv20",
+       "img": "cb1d06eb4e8b329e446b366a21e55324",
+       "min": 2,
+       "name": "Kobra",
+       "note": "",
+       "text": ""
+      },
+      {
+       "id": "a18wkem3o21",
+       "img": "661109b0a7564f3de4aef02df9e57b73",
+       "min": 2,
+       "name": "Heuschrecke",
+       "note": "",
+       "text": ""
+      }
+     ],
+     "title": "Bauchlage"
+    },
+    {
+     "id": "avp1hrwi822",
+     "steps": [
+      {
+       "id": "dv6xlowi823",
+       "img": "59c4b26dde59671e8fb3eeaa807e2c85",
+       "min": 3,
+       "name": "Liegende Drehung",
+       "note": "",
+       "text": ""
+      },
+      {
+       "id": "briis8nu126",
+       "img": "ee2769e56cd3c8c5717b821065311021",
+       "min": 2,
+       "name": "Apanasana",
+       "note": "",
+       "text": ""
+      },
+      {
+       "id": "4ow925yru1",
+       "img": "d0c4e0d896ff91d5ad2682db65bbc6ad",
+       "min": 3,
+       "name": "Schulterbrücke",
+       "note": "Schultervarianten",
+       "text": ""
+      },
+      {
+       "id": "5klvfkd1l2",
+       "img": "a7af98808edcacf48575570b700e5f93",
+       "min": 1,
+       "name": "Tisch",
+       "note": "Variante für die Schultern",
+       "text": ""
+      },
+      {
+       "id": "4nrqgss2u27",
+       "img": "1828ca8543f38f3f8dcfc046673d2e8f",
+       "min": 2,
+       "name": "Bär",
+       "note": "",
+       "text": ""
+      }
+     ],
+     "title": "Rückenlage"
+    },
+    {
+     "id": "5oyjwbxlw28",
+     "steps": [
+      {
+       "id": "6pm2xyxlw29",
+       "img": "223647ff325049532c2e466e79a74b67",
+       "min": 3,
+       "name": "Pranayama",
+       "note": "",
+       "text": ""
+      },
+      {
+       "id": "sghujgadm30",
+       "img": "8251143a188ffb73c1a4f0768888f35b",
+       "min": 8,
+       "name": "Savasana",
+       "note": "",
+       "text": ""
+      }
+     ],
+     "title": "ENDE"
+    }
+   ],
+   "end": "20:15",
+   "id": "o3chhflmf1",
+   "name": "VHS Stunde 6",
    "start": "18:45"
   }
  ],
