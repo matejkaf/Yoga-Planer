@@ -1,6 +1,6 @@
 {
  "v": 1,
- "publishedAt": "2026-11-26T15:42:08Z",
+ "publishedAt": "2026-12-03T15:24:17Z",
  "lessons": [
   {
    "blocks": [
@@ -1911,6 +1911,333 @@
    "end": "20:15",
    "id": "o3chhflmf1",
    "name": "VHS Stunde 6",
+   "start": "18:45"
+  },
+  {
+   "blocks": [
+    {
+     "id": "v7b1",
+     "title": "Aufwärmen im Stehen",
+     "steps": [
+      {
+       "id": "v7s01",
+       "img": "69cae2c803619632c3e5475c09fe554b",
+       "min": 2,
+       "name": "Ankommen",
+       "note": "gemeinsamer Atemzug",
+       "text": ""
+      },
+      {
+       "id": "v7s02",
+       "img": "62ceb0fb20244d2c3e6e9099b887b80b",
+       "min": 2,
+       "name": "Pinguingang",
+       "note": "",
+       "text": ""
+      },
+      {
+       "id": "v7s03",
+       "img": "6a90edb1a7fa275380f1ce7a9397547e",
+       "min": 2,
+       "name": "Beine und Arme heben",
+       "note": "abwechselnd",
+       "text": ""
+      },
+      {
+       "id": "v7s04",
+       "img": "9a44993691ce0e848cc8a1ac14515a7d",
+       "min": 2,
+       "name": "Hände + Arme",
+       "note": "",
+       "text": "TYI Übungen"
+      },
+      {
+       "id": "v7s05",
+       "img": "346416a1b76d107ae845a6e6972445cd",
+       "min": 2,
+       "name": "Hände Kopf ↔ Nieren",
+       "note": "Handrücken, Guy",
+       "text": ""
+      },
+      {
+       "id": "v7s06",
+       "img": "2a56ec1dcf13cc1b0b37e9996a113b5c",
+       "min": 3,
+       "name": "Wirbelsäule bewegen",
+       "note": "in vier Richtungen",
+       "text": ""
+      },
+      {
+       "id": "v7s07",
+       "img": "f18411c82842bcbdfb8de8084adc7cb4",
+       "min": 1,
+       "name": "Berghaltung",
+       "note": "Tadasana · nachspüren",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "id": "v7b2",
+     "title": "Standpositionen",
+     "steps": [
+      {
+       "id": "v7s08",
+       "img": "adf9a209057a8ee1f844853abdc5ea2a",
+       "min": 3,
+       "name": "Krieger I dynamisch",
+       "note": "",
+       "text": ""
+      },
+      {
+       "id": "v7s09",
+       "img": "35f2c99b619f6f3d99c475ccdbd2c7f2",
+       "min": 4,
+       "name": "Krieger II",
+       "note": "beide Seiten · angepasst · geringe Beugetiefe",
+       "text": ""
+      },
+      {
+       "id": "v7s10",
+       "img": "97712605e691c9440d376cd771e1e807",
+       "min": 3,
+       "name": "Dreieck",
+       "note": "Yoga-Vidya-Variante",
+       "text": ""
+      },
+      {
+       "id": "v7s11",
+       "img": "a75d15dffef77cb6e76378dc81e050d8",
+       "min": 3,
+       "name": "Baum",
+       "note": "beide Seiten",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "id": "v7b3",
+     "title": "Schultern",
+     "steps": [
+      {
+       "id": "v7s12",
+       "img": "",
+       "min": 1,
+       "name": "Schultern kreisen",
+       "note": "",
+       "text": ""
+      },
+      {
+       "id": "v7s13",
+       "img": "e401462db829434b3afbdd30a377584c",
+       "min": 2,
+       "name": "Gomuk Asana",
+       "note": "Vorübung (Ellbogen halten)",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "id": "v7b4",
+     "title": "Vierfüßler",
+     "steps": [
+      {
+       "id": "v7s14",
+       "img": "cdb9e8d1108f5f309cc30c27b37a3df3",
+       "min": 2,
+       "name": "Katze-Kuh",
+       "note": "",
+       "text": ""
+      },
+      {
+       "id": "v7s15",
+       "img": "231c6374fdd62f4daa98e3298912892d",
+       "min": 3,
+       "name": "Silvio-Mobilisation",
+       "note": "beide Seiten, mit Aufdrehen",
+       "text": "- Fuß ausgestellt\n- sanfte Drehung"
+      },
+      {
+       "id": "v7s16",
+       "img": "f4d81a7406427f9fea551f5ad4d42733",
+       "min": 2,
+       "name": "Thread the Needle",
+       "note": "Mit ausgestelltem Bein",
+       "text": ""
+      },
+      {
+       "id": "v7s17",
+       "img": "fd912fdda6cbe77ddd5f9693c78917ae",
+       "min": 2,
+       "name": "Herabschauender Hund",
+       "note": "angepasst",
+       "text": "- Knie bleiben weich\n- Fersen müssen den Boden nicht erreichen"
+      }
+     ]
+    },
+    {
+     "id": "v7b5",
+     "title": "Bauchlage",
+     "steps": [
+      {
+       "id": "v7s18",
+       "img": "8fa56388c51d0c61c408054f7b2c0b13",
+       "min": 2,
+       "name": "Sphinx → Bauchlage",
+       "note": "",
+       "text": ""
+      },
+      {
+       "id": "v7s19",
+       "img": "cb1d06eb4e8b329e446b366a21e55324",
+       "min": 2,
+       "name": "Kobra",
+       "note": "",
+       "text": ""
+      },
+      {
+       "id": "v7s20",
+       "img": "661109b0a7564f3de4aef02df9e57b73",
+       "min": 3,
+       "name": "Halbe Heuschrecke",
+       "note": "beide Seiten",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "id": "v7b6",
+     "title": "Sitz",
+     "steps": [
+      {
+       "id": "v7s21",
+       "img": "1413396da01ea0638886b1197ff40091",
+       "min": 1,
+       "name": "Gräser im Wind",
+       "note": "Sitz, Beine angewinkelt, auf Arme gestützt",
+       "text": ""
+      },
+      {
+       "id": "v7s22",
+       "img": "5044a950adae69e06d6b9679d813d0de",
+       "min": 1,
+       "name": "Einbeinige Vorbeuge",
+       "note": "rechts",
+       "text": ""
+      },
+      {
+       "flip": true,
+       "id": "v7s23",
+       "img": "5044a950adae69e06d6b9679d813d0de",
+       "min": 1,
+       "name": "Einbeinige Vorbeuge",
+       "note": "links",
+       "text": ""
+      },
+      {
+       "id": "v7s24",
+       "img": "f2a998ed147be3eeaf38fda994ff1ff1",
+       "min": 1,
+       "name": "Schmetterling",
+       "note": "",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "id": "v7b7",
+     "title": "Bauchmuskeln",
+     "steps": [
+      {
+       "id": "v7s25",
+       "img": "cf8128270d7a628b6e353dd4bc40783b",
+       "min": 2,
+       "name": "Becken kippen",
+       "note": "Rückenlage · klein und atemgeführt",
+       "text": ""
+      },
+      {
+       "id": "v7s26",
+       "img": "22ebb354efba2bce6ca6bbfb5af3a7f4",
+       "min": 3,
+       "name": "Ferse wegschieben",
+       "note": "abwechselnd l/r",
+       "text": ""
+      },
+      {
+       "id": "v7s27",
+       "img": "d0c4e0d896ff91d5ad2682db65bbc6ad",
+       "min": 3,
+       "name": "Schulterbrücke",
+       "note": "dynamisch · ruhige Atmung",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "id": "v7b8",
+     "title": "Rückenlage",
+     "steps": [
+      {
+       "id": "v7s28",
+       "img": "ee2769e56cd3c8c5717b821065311021",
+       "min": 2,
+       "name": "Apanasana",
+       "note": "",
+       "text": ""
+      },
+      {
+       "id": "v7s29",
+       "img": "59c4b26dde59671e8fb3eeaa807e2c85",
+       "min": 2,
+       "name": "Liegende Drehung",
+       "note": "beide Seiten",
+       "text": ""
+      },
+      {
+       "id": "v7s30",
+       "img": "ff6d22fd72fb62fb9ca4a0de11d0fba0",
+       "min": 2,
+       "name": "Liegender Schmetterling",
+       "note": "Hüftbeweglichkeits-Sequenz · Knie bei Bedarf mit Polstern stützen",
+       "text": ""
+      },
+      {
+       "id": "v7s31",
+       "img": "090c6b754c87632ef9b717c596d188d5",
+       "min": 1,
+       "name": "Beine kreisen",
+       "note": "Rückenmassage",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "id": "v7b9",
+     "title": "Savasana",
+     "steps": [
+      {
+       "id": "v7s32",
+       "img": "223647ff325049532c2e466e79a74b67",
+       "min": 2,
+       "name": "Bauchatmung",
+       "note": "",
+       "text": ""
+      },
+      {
+       "id": "v7s33",
+       "img": "8251143a188ffb73c1a4f0768888f35b",
+       "min": 10,
+       "name": "Savasana",
+       "note": "ruhige Atemwahrnehmung",
+       "text": ""
+      }
+     ]
+    }
+   ],
+   "end": "20:15",
+   "id": "vhs7",
+   "name": "VHS Stunde 7",
    "start": "18:45"
   }
  ],
